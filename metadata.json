@@ -1,0 +1,5 @@
+{
+  "name": "Smart Counter",
+  "description": "A sophisticated counter application featuring history tracking, adjustable steps, and AI-powered number facts using Gemini.",
+  "requestFramePermissions": []
+}
